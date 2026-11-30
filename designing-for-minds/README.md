@@ -20,3 +20,6 @@ The included assets/social-preview.png is a generic link preview (not a completi
 
 ## Interaction update
 Guided lab sequence A → B → comparison; resume unfinished chapters; updated typography and responsive action hierarchy. Existing browser progress uses the same storage key.
+
+### Optional sound effects
+Original, synthesised Web Audio cues play only in response to game actions. Correct answers use a gentle rising chime; incorrect answers use a soft descending pair. The Lizard and Owl use stylised gecko chirps and double hoots followed by answer feedback. Reveals, Bingo lines and lab transitions have distinct non-judgmental cues. The speaker toggle next to Reset Bias remembers the visitor's sound preference independently of learning progress. No audio downloads, external dependencies or background music are needed. Audio may be unavailable in some embedded browsers or device sound settings; visual feedback remains intact.

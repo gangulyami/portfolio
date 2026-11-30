@@ -16,3 +16,8 @@ html{scroll-padding-top:82px}body{font-size:16px;line-height:1.55}.page{padding-
 .progress-wrap{flex-shrink:0;white-space:nowrap;gap:10px}.reset-icon{display:inline-grid;place-items:center;flex:0 0 44px;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:transparent;color:var(--muted);transition:background .15s,color .15s}.reset-icon:hover{background:#e8e5da;color:var(--dark)}.reset-icon:focus-visible{outline-offset:1px}.reset-icon svg{pointer-events:none}.menu-btn{flex-shrink:0}
 @media(max-width:600px){.progress-wrap{gap:4px}.reset-icon{margin-left:0}.reset-icon svg{width:18px;height:18px}.brand{min-width:0;white-space:normal;line-height:1.15}.brand span:last-child{max-width:105px}.menu-btn{min-height:44px}.track{width:30px}.top-inner{gap:6px}}
 @media(max-width:360px){.track{display:block;width:22px}.brand span:last-child{max-width:95px}.top-inner{gap:4px}.progress-wrap{gap:3px}}
+
+/* Sound is a quiet, optional secondary control next to Reset Bias. */
+.sound-icon{display:inline-grid;place-items:center;flex:0 0 44px;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:transparent;color:var(--muted);transition:background .15s,color .15s}.sound-icon:hover{background:#e8e5da;color:var(--dark)}.sound-icon:focus-visible{outline-offset:1px}.sound-icon svg{pointer-events:none}.sound-icon[aria-pressed=false]{color:#77786e}
+@media(max-width:600px){.sound-icon svg{width:18px;height:18px}.progress-wrap{gap:2px}.top-inner{gap:4px}.brand span:last-child{max-width:100px}.track{width:24px}}
+@media(max-width:380px){.top-inner{gap:3px;padding-left:8px;padding-right:8px}.brand-mark{display:none}.track{display:none}.brand span:last-child{max-width:84px}.progress-wrap{gap:1px}.menu-btn{padding:7px 6px}}
