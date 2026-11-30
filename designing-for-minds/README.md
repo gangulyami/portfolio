@@ -17,3 +17,6 @@ The original deck's illustrations and concepts are adapted, including all 25 OTT
 Complete all six learning chapters and open the debrief to unlock the achievement card. Share sheet support depends on the browser/app; PNG and SVG downloads and copyable captions are available as alternatives. The shared URL always points to the start of the published site, without progress, scores or notes. Public HTTPS hosting is required for native sharing and clipboard features.
 
 The included assets/social-preview.png is a generic link preview (not a completion claim). For reliable previews on social platforms, replace `assets/social-preview.png` in each HTML file's `og:image` meta tag with its full published HTTPS URL, e.g. `https://YOUR-USERNAME.github.io/YOUR-REPO/assets/social-preview.png`. Use the actual deployment URL; the example is not a live link. For the standalone edition, host this PNG alongside it in an assets folder or set og:image to its absolute public URL. Preview behavior and caching are controlled by the social platforms.
+
+## Interaction update
+Guided lab sequence A → B → comparison; resume unfinished chapters; updated typography and responsive action hierarchy. Existing browser progress uses the same storage key.
