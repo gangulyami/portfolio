@@ -23,3 +23,6 @@ Guided lab sequence A → B → comparison; resume unfinished chapters; updated 
 
 ### Optional sound effects
 Original, synthesised Web Audio cues play only in response to game actions. Correct answers use a gentle rising chime; incorrect answers use a soft descending pair. The Lizard and Owl use stylised gecko chirps and double hoots followed by answer feedback. Reveals, Bingo lines and lab transitions have distinct non-judgmental cues. The speaker toggle next to Reset Bias remembers the visitor's sound preference independently of learning progress. No audio downloads, external dependencies or background music are needed. Audio may be unavailable in some embedded browsers or device sound settings; visual feedback remains intact.
+
+### Audio reliability update
+Upload the entire folder, including assets/sounds. Original synthesised WAV files play directly from answer clicks, with Web Audio fallback. Character cards include optional sound previews. Header controls are present in each HTML page, and versioned script/style URLs help avoid stale caches.

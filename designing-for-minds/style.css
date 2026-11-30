@@ -21,3 +21,17 @@ html{scroll-padding-top:82px}body{font-size:16px;line-height:1.55}.page{padding-
 .sound-icon{display:inline-grid;place-items:center;flex:0 0 44px;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:transparent;color:var(--muted);transition:background .15s,color .15s}.sound-icon:hover{background:#e8e5da;color:var(--dark)}.sound-icon:focus-visible{outline-offset:1px}.sound-icon svg{pointer-events:none}.sound-icon[aria-pressed=false]{color:#77786e}
 @media(max-width:600px){.sound-icon svg{width:18px;height:18px}.progress-wrap{gap:2px}.top-inner{gap:4px}.brand span:last-child{max-width:100px}.track{width:24px}}
 @media(max-width:380px){.top-inner{gap:3px;padding-left:8px;padding-right:8px}.brand-mark{display:none}.track{display:none}.brand span:last-child{max-width:84px}.progress-wrap{gap:1px}.menu-btn{padding:7px 6px}}
+
+/* Persistent header actions. */
+.progress-wrap #reset-toggle,.progress-wrap #sound-toggle{display:inline-grid;visibility:visible;opacity:1;flex:0 0 44px;width:44px;height:44px;color:var(--dark);border:1px solid transparent}
+.progress-wrap #reset-toggle:hover,.progress-wrap #sound-toggle:hover{background:#e9e6da;border-color:var(--line)}
+#progress-text{white-space:nowrap;flex-shrink:0;font-variant-numeric:tabular-nums}
+.animal-preview{display:inline-flex;align-items:center;min-height:44px;border:0;padding:4px 0;background:transparent;color:var(--dark);font-size:.82rem;font-weight:700;text-decoration:underline;text-underline-offset:4px;margin:3px 0 5px}
+@media(max-width:420px){.top-inner{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 8px;padding:7px 12px}.brand{grid-column:1;grid-row:1}.brand-mark{display:grid;flex:0 0 30px;width:30px;height:30px}.brand span:last-child{max-width:none;white-space:normal}.menu-btn{grid-column:2;grid-row:1;justify-self:end;min-height:44px}.progress-wrap{grid-column:1/-1;grid-row:2;gap:6px;width:100%;justify-content:flex-end}.progress-wrap .track{display:block;width:auto;flex:1;max-width:none}.menu-panel{top:100%;right:12px}.progress-wrap #reset-toggle,.progress-wrap #sound-toggle{border-color:var(--line);background:#fffdf8}}
+
+/* Meet your brain: one reading and interaction grid. */
+.brain-pair,.brain-note,.brain-game,.brain-takeaway{width:100%;max-width:920px;margin-inline:auto;}
+.brain-note{margin-block:16px 24px;padding:12px 16px;line-height:1.55;font-size:.88rem;}
+.brain-game{margin-block:0 24px;}
+.brain-takeaway{margin-block:0 24px;}
+@media(max-width:600px){.brain-note{margin-block:12px 20px;padding:11px 12px;}.brain-game,.brain-takeaway{margin-bottom:20px;}}
