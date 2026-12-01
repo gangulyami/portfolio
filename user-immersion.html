@@ -38,11 +38,57 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.028em}h1{font
 #main .insight .response{border-top:1px solid var(--line);padding-top:12px;margin-top:16px}
 #main .insight .response strong{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.09em;text-transform:uppercase;color:var(--lav);margin-bottom:5px}
 @media(max-width:700px){#main .section-head h2{font-size:clamp(31px,8vw,45px)}#main .method-heading{margin-top:25px}#main .insight{padding-bottom:10px}}
+
+/* Research hero: separate signals, overlapping perspectives, a point of focus. */
+#main .immersion-hero{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);align-items:center;gap:clamp(12px,3vw,45px);padding-top:clamp(120px,11vw,165px);padding-bottom:clamp(24px,3vw,40px)}
+.immersion-copy{position:relative;min-width:0;z-index:1}
+#main .immersion-copy h1{font-size:clamp(51px,6.3vw,100px);line-height:1.01}
+#main .immersion-copy .subtitle{max-width:580px;margin-top:18px}
+.immersion-art{margin:0;min-width:0;width:100%;max-width:550px;justify-self:center;pointer-events:none;position:relative;isolation:isolate}
+.immersion-art svg{display:block;width:100%;height:auto;overflow:visible}
+.immersion-art .im-lens,.immersion-art .im-focus,.immersion-art .im-drift{transform-box:fill-box;transform-origin:center;will-change:transform,opacity}
+.im-lens-a{animation:im-float-a 10s ease-in-out infinite}
+.im-lens-b{animation:im-float-b 10s ease-in-out infinite}
+.im-lens-c{animation:im-float-c 10s ease-in-out infinite}
+.im-focus{animation:im-breathe 10s ease-in-out infinite}
+.im-drift-a{animation:im-signals-a 10s ease-in-out infinite}
+.im-drift-b{animation:im-signals-b 10s ease-in-out infinite}
+@keyframes im-float-a{0%,100%{transform:translate(-13px,-7px) rotate(-4deg)}50%{transform:translate(7px,3px) rotate(3deg)}}
+@keyframes im-float-b{0%,100%{transform:translate(15px,-7px) rotate(4deg)}50%{transform:translate(-7px,4px) rotate(-3deg)}}
+@keyframes im-float-c{0%,100%{transform:translate(0,13px) rotate(-3deg)}50%{transform:translate(0,-5px) rotate(2deg)}}
+@keyframes im-breathe{0%,100%{opacity:.54;transform:scale(.86)}50%{opacity:1;transform:scale(1.06)}}
+@keyframes im-signals-a{0%,100%{transform:translate(-4px,2px);opacity:.8}50%{transform:translate(20px,0);opacity:.48}}
+@keyframes im-signals-b{0%,100%{transform:translate(4px,-2px);opacity:.8}50%{transform:translate(-20px,0);opacity:.48}}
+@media(max-width:850px){#main .immersion-hero{grid-template-columns:1fr;gap:0;padding-top:112px;padding-bottom:22px}#main .immersion-copy h1{font-size:clamp(46px,10.6vw,76px)}.immersion-art{max-width:390px;width:92%;margin-top:-8px;margin-bottom:-8px}}
+@media(max-width:480px){.immersion-art{max-width:320px;width:92%;margin-top:0}#main .immersion-copy .subtitle{margin-top:12px}}
+@media(prefers-reduced-motion:reduce){.immersion-art *{animation:none!important}}
+@media print{#main .immersion-hero{display:block;padding-top:0}.immersion-art{display:none}}
 </style></head>
 <body><div aria-hidden="true" class="portfolio-progress"></div><nav aria-label="Portfolio navigation" class="portfolio-nav"><a aria-label="Amrita Ganguly home" class="portfolio-brand" href="amritaganguly.html"><i>a.</i><span>amrita ganguly</span></a><div class="portfolio-tools"><a class="portfolio-secondary" href="amritaganguly.html#work">Work</a><a class="portfolio-secondary" href="amritaganguly.html#atlas">Atlas</a><a class="portfolio-back" href="amritaganguly.html">← Portfolio</a><button aria-pressed="false" class="portfolio-motion" title="Pause animations" type="button">Ⅱ Motion</button></div></nav><a class="skip" href="#main">Skip to content</a>
 
 <main id="main"><div class="wrap">
-<header class="hero"><div aria-hidden="true" class="portfolio-orbit"><b></b><span></span></div><div class="eyebrow">Design leadership / Ways of working</div><h1><span class="hero-title-line"><i>Research beyond</i></span> <span class="hero-title-line"><i>the screen.</i></span></h1><p class="subtitle">How I brought field research and direct user engagement into the design practice.</p></header>
+<header class="hero immersion-hero"><div class="immersion-copy"><div class="eyebrow">Design leadership / Ways of working</div><h1><span class="hero-title-line"><i>Research beyond</i></span> <span class="hero-title-line"><i>the screen.</i></span></h1><p class="subtitle">How I brought field research and direct user engagement into the design practice.</p></div><figure class="immersion-art" role="img" aria-label="Abstract overlapping translucent lenses bring scattered signals into focus, representing contextual observation, different perspectives and research synthesis.">
+<svg viewBox="0 0 520 380" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<radialGradient id="im-aura"><stop stop-color="#b9a2f6" stop-opacity=".27"/><stop offset=".55" stop-color="#8063b8" stop-opacity=".09"/><stop offset="1" stop-color="#101014" stop-opacity="0"/></radialGradient>
+<linearGradient id="im-edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7eaff" stop-opacity=".88"/><stop offset=".3" stop-color="#c7aafa" stop-opacity=".64"/><stop offset=".58" stop-color="#9bd9e8" stop-opacity=".28"/><stop offset="1" stop-color="#ecc9df" stop-opacity=".85"/></linearGradient>
+<linearGradient id="im-glass1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e9d8ff" stop-opacity=".30"/><stop offset=".45" stop-color="#9774d5" stop-opacity=".05"/><stop offset=".78" stop-color="#9bd9e8" stop-opacity=".16"/><stop offset="1" stop-color="#cbb5f3" stop-opacity=".06"/></linearGradient>
+<linearGradient id="im-glass2" x1="1" y1="0" x2="0" y2="1"><stop stop-color="#bcf0f0" stop-opacity=".32"/><stop offset=".48" stop-color="#97b5e6" stop-opacity=".05"/><stop offset="1" stop-color="#c8b8f5" stop-opacity=".20"/></linearGradient>
+<linearGradient id="im-glass3" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#ecbed9" stop-opacity=".29"/><stop offset=".48" stop-color="#e6c7ff" stop-opacity=".05"/><stop offset="1" stop-color="#f6e1c6" stop-opacity=".24"/></linearGradient>
+<radialGradient id="im-core"><stop stop-color="#fff3df" stop-opacity=".95"/><stop offset=".16" stop-color="#f2dcff" stop-opacity=".65"/><stop offset=".46" stop-color="#c8b8f5" stop-opacity=".25"/><stop offset="1" stop-color="#9bd9e8" stop-opacity="0"/></radialGradient>
+<filter id="im-soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="10"/></filter>
+<filter id="im-halo" x="-120%" y="-120%" width="340%" height="340%"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>
+<ellipse cx="268" cy="190" rx="238" ry="173" fill="url(#im-aura)"/>
+<g class="im-drift im-drift-a" fill="#c8b8f5">
+<circle cx="84" cy="107" r="2.1" opacity=".68"/><circle cx="51" cy="186" r="1.4" opacity=".42"/><circle cx="115" cy="252" r="2.4" opacity=".65"/><circle cx="171" cy="64" r="1.5" opacity=".58"/><circle cx="70" cy="276" r="1.2" opacity=".35"/><circle cx="142" cy="145" r="1.8" opacity=".82"/>
+</g>
+<g class="im-drift im-drift-b" fill="#9bd9e8"><circle cx="424" cy="101" r="2.2" opacity=".64"/><circle cx="470" cy="176" r="1.6" opacity=".7"/><circle cx="436" cy="275" r="2.1" opacity=".56"/><circle cx="367" cy="318" r="1.6" opacity=".45"/><circle cx="479" cy="245" r="1" opacity=".46"/></g>
+<g class="im-lens im-lens-a"><ellipse cx="211" cy="173" rx="146" ry="96" transform="rotate(-32 211 173)" fill="#b6a1f2" opacity=".055" filter="url(#im-soft)"/><ellipse cx="211" cy="173" rx="146" ry="96" transform="rotate(-32 211 173)" fill="url(#im-glass1)" stroke="url(#im-edge)" stroke-width="1.2"/><ellipse cx="211" cy="173" rx="140" ry="90" transform="rotate(-32 211 173)" fill="none" stroke="#e8d9ff" stroke-opacity=".17" stroke-width=".7"/><path d="M99 190C102 132 176 75 250 77" fill="none" stroke="#f1e2ff" stroke-opacity=".55" stroke-width="1.8" stroke-linecap="round"/></g>
+<g class="im-lens im-lens-b"><ellipse cx="315" cy="175" rx="145" ry="90" transform="rotate(38 315 175)" fill="url(#im-glass2)" stroke="url(#im-edge)" stroke-width="1.2"/><ellipse cx="315" cy="175" rx="139" ry="84" transform="rotate(38 315 175)" fill="none" stroke="#bff0f3" stroke-opacity=".2" stroke-width=".7"/><path d="M264 77C326 70 404 128 432 190" stroke="#d8f6fb" stroke-opacity=".57" stroke-width="1.8" fill="none" stroke-linecap="round"/></g>
+<g class="im-lens im-lens-c"><ellipse cx="264" cy="227" rx="130" ry="78" transform="rotate(-7 264 227)" fill="url(#im-glass3)" stroke="url(#im-edge)" stroke-width="1.2"/><ellipse cx="264" cy="227" rx="123" ry="72" transform="rotate(-7 264 227)" fill="none" stroke="#f2d9e7" stroke-opacity=".19" stroke-width=".7"/><path d="M160 267C209 314 311 311 373 265" stroke="#f3dce4" stroke-opacity=".57" stroke-width="1.6" fill="none" stroke-linecap="round"/></g>
+<g class="im-focus"><ellipse cx="264" cy="187" rx="88" ry="79" fill="url(#im-core)" opacity=".58"/><g fill="none" stroke="#f3eaff" stroke-opacity=".56" stroke-width=".85"><ellipse cx="264" cy="187" rx="38" ry="25" transform="rotate(-25 264 187)"/><ellipse cx="264" cy="187" rx="38" ry="25" transform="rotate(35 264 187)"/><ellipse cx="264" cy="187" rx="38" ry="25" transform="rotate(95 264 187)"/></g><circle cx="264" cy="187" r="10" fill="#f8e4ff" opacity=".65" filter="url(#im-halo)"/><circle cx="264" cy="187" r="3.5" fill="#fff4e8"/><g fill="#f4e6ff"><circle cx="234" cy="170" r="2" opacity=".85"/><circle cx="291" cy="173" r="2" opacity=".8"/><circle cx="280" cy="213" r="2" opacity=".85"/><circle cx="246" cy="214" r="1.8" opacity=".75"/></g></g>
+</svg></figure></header>
 <div class="hero-foot"><span>Selected practices · Swiggy &amp; Instamart</span><span>Consumer, partner &amp; operational ecosystems</span></div>
 <div class="lens portfolio-reveal"><div><div class="label">Where</div><strong>Tier 1–3 cities</strong><p>Dark stores, warehouses and business environments.</p></div><div><div class="label">Who</div><strong>Across roles</strong><p>Frontline, tactical and strategic users.</p></div><div><div class="label">Cadence</div><strong>Monthly</strong><p>Field visits, plus project-led research and validation.</p></div></div>
 </div><nav aria-label="Page sections" class="jump"><div class="wrap"><a href="#rituals">Research practice</a><a href="#users">User groups</a><a href="#signals">Field insights</a><a href="#culture">Research culture</a></div></nav>
