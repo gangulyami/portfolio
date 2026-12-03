@@ -68,9 +68,9 @@ main .ops-deck{padding:0;margin:32px 0 0;scroll-margin:0}.ops-deck-head{display:
 .portfolio-confidentiality .label{color:var(--lav,#c8b8f5);margin:0 0 5px;font-size:10px;letter-spacing:.12em}
 .portfolio-confidentiality p{font:400 13px/1.7 var(--sans);max-width:900px;margin:0;color:var(--muted)}
 .portfolio-confidentiality strong{font-weight:600;color:var(--ink)}
-.portfolio-confidentiality::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(110deg,transparent 34%,rgba(200,184,245,.035) 44%,rgba(222,211,255,.075) 50%,rgba(200,184,245,.035) 56%,transparent 66%);transform:translateX(-110%);opacity:0}
-.portfolio-confidentiality.pc-shimmer::after{animation:pc-shimmer-sweep 4s cubic-bezier(.22,.61,.36,1) .18s 2 both}
-@keyframes pc-shimmer-sweep{0%{transform:translateX(-110%);opacity:0}14%{opacity:1}85%{opacity:1}100%{transform:translateX(110%);opacity:0}}
+.portfolio-confidentiality::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(110deg,transparent 34%,rgba(200,184,245,.035) 44%,rgba(222,211,255,.075) 50%,rgba(200,184,245,.035) 56%,transparent 66%);transform:translateX(-66%);opacity:0}
+.portfolio-confidentiality.pc-shimmer::after{animation:pc-shimmer-sweep 4s cubic-bezier(.3,.2,.7,.8) .18s 2 both}
+@keyframes pc-shimmer-sweep{0%{transform:translateX(-66%);opacity:0}5%{opacity:1}95%{opacity:1}100%{transform:translateX(66%);opacity:0}}
 @media(max-width:550px){.portfolio-confidentiality{padding:16px;gap:11px;border-radius:15px}.portfolio-confidentiality .pc-icon{width:32px;height:32px;flex-basis:32px}.portfolio-confidentiality p{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.portfolio-confidentiality.pc-shimmer::after{animation:none!important;opacity:0!important}}
 .portfolio-paused .portfolio-confidentiality.pc-shimmer::after{animation:none!important;opacity:0!important}
