@@ -1,19 +1,23 @@
 # Field Notes publishing workflow
 
-The live collection is /field-notes/. It intentionally starts empty and has noindex,follow until there is approved editorial content. No draft text should be uploaded to this public repository.
+The live collection is /field-notes/. It intentionally starts empty with noindex,follow until approved editorial content exists. Never upload unpublished drafts.
 
-## Publish a note
+## Categories
+Use one primary category per note. Use the exact key and label below:
+- systems — Systems, competency & human realities
+- commerce — Commerce & design economics
+- judgement — Judgement & people leadership
+- organisation — Organisational design
+- futures — Industry & possible futures
 
-1. Copy article-template.html into field-notes/<slug>/index.html. Use a durable lowercase hyphenated slug. Replace every placeholder. Escape HTML text/attributes and separately JSON-escape TITLE_JSON and DESCRIPTION_JSON (without surrounding quotation marks; also escape < as Unicode U+003C in inline JSON). Use the actual publication date and the approved prose. Remove READ_TIME if unknown. Use meaningful h2 headings and real text for visual stories; add descriptive alt text and figure captions where needed. Optional article images go in the article's folder; include og:image and Article image if there is a suitable approved image.
-2. Use the collection's shared editorial.css. Keep the article link and canonical URL identical to its final path. Use the same person ID https://amritaganguly.com/#person.
-3. Replace the empty state in field-notes/index.html with a list using this structure (newest first):
-   <ul class="note-list">
-     <li><a class="note-card" href="./slug/"><div><span class="mono">TOPIC · FORMAT · DATE</span><h3>TITLE</h3><p>DESCRIPTION</p></div><svg class="arrow" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 15 15 5 M6 5h9v9"/></svg></a></li>
-   </ul>
-   Update the published count. Remove the collection's noindex,follow tag at first publication.
-4. Add the collection URL (once) and each published article canonical URL to the root sitemap.xml. Do not add drafts, templates or duplicates. Keep sitemap entries consistent with published pages.
-5. Verify the page, article schema, HTML links, mobile layout, images and sitemap. Add optional social-post source links if appropriate; no requirement to reproduce every social post verbatim.
+## Publish an approved note
+1. Copy article-template.html into field-notes/<slug>/index.html. Replace every placeholder (including CATEGORY_KEY and CATEGORY_NAME). Use a durable lowercase hyphenated slug, approved prose and actual date. Escape HTML values and JSON-escape TITLE_JSON and DESCRIPTION_JSON separately (escape < as Unicode U+003C in inline JSON). Keep canonical URL and author ID https://amritaganguly.com/#person. Remove the reading-time metadata block if unknown. OPTIONAL_COVER_HTML can be empty or a figure with class="article-cover", meaningful image alt text and optional caption; add approved og:image and Article image metadata where appropriate.
+2. Insert a static card into the existing ul#note-list in field-notes/index.html, newest first. Use this structure:
+```html
+<li data-category="CATEGORY_KEY"><a class="note-card" href="./slug/"><span class="category-label">CATEGORY_NAME</span><span class="note-meta">FORMAT · DATE</span><h3>TITLE</h3><p>DESCRIPTION</p><span class="note-action">Read note <svg class="board-arrow" viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 15 15 5M6 5h9v9"/></svg></span></a></li>
+```
+   Optionally add an approved image before the title. Remove hidden from the related section when providing static curated links. Otherwise the related section automatically reads published archive cards, excludes the current article, and groups same-category and other-category notes. For search crawlability, preferably include static related links at publication (with category label and note title), update those links as relevant new articles appear, and remove the hidden attribute. The JS fallback requires a successful same-origin archive fetch; the all-notes/category links remain usable regardless.
+3. Update initial published count and add hidden to #note-empty when the first note is published. Keep #note-empty in the markup for filter-specific empty states. Remove collection noindex,follow only at first approved publication. All static cards remain accessible without JS; filtering requires JS.
+4. Add the collection URL (once) and article canonical URL to sitemap.xml. No drafts or templates in sitemap. Verify canonical, article schema, links, mobile layout, category filters, related links and sitemap.
 
-Formats may include essay, visual essay, reflection, observation or research note. No date, citation, read time or claim should be invented. A social post that has been adapted for the site can retain its original context and link back to its discussion.
-
-The template is a scaffold, not a published article. GitHub Pages does not publish this dot-directory by default.
+Formats may include essay, visual essay, reflection, observation or research note. Do not invent dates, citations, read times or claims. The template is a scaffold, not a published article.
