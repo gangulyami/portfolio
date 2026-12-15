@@ -124,8 +124,9 @@ controls.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'&&index>0){e.preve
 stage.append(img);viewer.append(stage,controls);figure.append(head,viewer,caption);
 const ready=new Promise((resolve,reject)=>{img.addEventListener('load',resolve,{once:true});img.addEventListener('error',reject,{once:true});});show(0);await ready;
 img.addEventListener('error',()=>{img.alt='Preview unavailable. Open the full PDF to read this page.';});
-body.append(figure);
-if(aside){const jump=el('a','pdf-jump','View original carousel ↓');jump.href='#original-carousel';aside.append(jump);}
+const hasCover=!!document.querySelector('.article-page .article-cover:not([hidden])');
+if(hasCover){body.append(figure);}else{figure.classList.add('pdf-preview--hero');body.prepend(figure);}
+if(aside){const jump=el('a','pdf-jump',hasCover?'View original carousel ↓':'View original carousel');jump.href='#original-carousel';aside.append(jump);}
 }
 init().catch(()=>{});
 })();
