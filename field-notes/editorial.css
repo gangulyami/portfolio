@@ -73,7 +73,6 @@
 .pdf-preview .pdf-controls button:hover:not(:disabled){background:#e9e1fa}
 .pdf-preview .pdf-controls button:disabled{opacity:.35;cursor:default}
 .pdf-preview .pdf-count{min-width:86px;text-align:center;font:600 12px/1.5 var(--sans);color:var(--ink);font-variant-numeric:tabular-nums}
-.article-page .reading-aside .pdf-jump{display:inline-flex;align-items:center;gap:7px;margin-top:16px;font:700 12px/1.4 var(--sans);min-height:44px}
 @media(max-width:680px){.article-page .article-body .pdf-preview{margin-top:2em}.pdf-preview .pdf-controls{gap:10px}}
 @media print{.pdf-preview .pdf-controls{display:none!important}.pdf-preview .pdf-viewer{background:white;border:0;padding:0}}
 
@@ -82,3 +81,6 @@
 .notes-board .note-card img.pdf-thumbnail,.notes-board .note-card img.decision-thumbnail{aspect-ratio:16/10;object-fit:cover;object-position:center;background:transparent}
 .notes-board .note-list.is-list .note-card img.pdf-thumbnail,.notes-board .note-list.is-list .note-card img.decision-thumbnail{aspect-ratio:16/10}
 .article-page .article-cover.decision-cover img{object-fit:contain;width:100%;max-height:none}
+
+/* Editorial category context in the article companion. */
+.article-page .reading-aside .reading-category-context{font-family:var(--sans);font-size:10px;line-height:1.2;font-weight:400;color:var(--muted);margin:0 0 12px;}

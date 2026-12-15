@@ -92,7 +92,7 @@ draw();
 'use strict';
 const slug=location.pathname.match(/^\/field-notes\/([^/]+)(?:\/index\.html|\/)?$/)?.[1];
 const enabled=new Set(['what-will-ai-release','design-is-discipline','designing-for-the-and','designing-for-both-sides-of-the-pl','if-the-edge-case-is-the-actual-workday','evaluation-requires-existence-let-it-exist-first']);
-const body=document.querySelector('.article-page .article-body'),aside=document.querySelector('.article-page .reading-aside');
+const body=document.querySelector('.article-page .article-body');
 if(!body||!enabled.has(slug))return;
 const base='/field-notes/media/'+slug+'/';
 const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt)n.textContent=txt;return n;};
@@ -119,7 +119,7 @@ const ready=new Promise((resolve,reject)=>{img.addEventListener('load',resolve,{
 img.addEventListener('error',()=>{img.alt='Preview unavailable for this page.';});
 const hasCover=!!document.querySelector('.article-page .article-cover:not([hidden])');
 if(hasCover){body.append(figure);}else{figure.classList.add('pdf-preview--hero');body.prepend(figure);}
-if(aside){const jump=el('a','pdf-jump',hasCover?'View original carousel ↓':'View original carousel');jump.href='#original-carousel';aside.append(jump);}
+
 }
 init().catch(()=>{});
 })();
