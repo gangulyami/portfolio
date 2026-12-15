@@ -83,4 +83,4 @@
 .article-page .article-cover.decision-cover img{object-fit:contain;width:100%;max-height:none}
 
 /* Editorial category context in the article companion. */
-.article-page .reading-aside .reading-category-context{font-family:var(--sans);font-size:10px;line-height:1.2;font-weight:400;color:var(--muted);margin:0 0 12px;}
+.article-page .reading-aside p.reading-category-context{font-family:var(--sans);font-size:10px!important;line-height:1.2!important;font-weight:400;color:var(--muted);margin:0 0 12px;-webkit-text-size-adjust:100%;text-size-adjust:100%;}
