@@ -17,7 +17,25 @@ function updateHeader(){queued=false;const compact=heading.getBoundingClientRect
 function scheduleHeader(){if(!queued){queued=true;requestAnimationFrame(updateHeader);}}
 addEventListener('scroll',scheduleHeader,{passive:true});addEventListener('resize',scheduleHeader,{passive:true});addEventListener('pageshow',scheduleHeader);document.fonts?.ready.then(scheduleHeader);updateHeader();
 const mobile=matchMedia('(max-width:680px)');
-function arrange(){if(mobile.matches){if(grid.firstElementChild!==aside)grid.prepend(aside);}else if(grid.lastElementChild!==aside){grid.append(aside);}}
+const head=heading.closest('.article-head'),meta=head?.querySelector('.article-meta');
+const left=document.createElement('div');left.className='reader-main';
+const covers=[];
+if(head?.parentElement===grid.parentElement){for(let el=head.nextElementSibling;el&&el!==grid;el=el.nextElementSibling){if(el.matches('.article-cover'))covers.push(el);}}
+const canCombine=head?.parentElement===grid.parentElement;
+function arrange(){
+if(mobile.matches){
+if(left.parentElement===grid){grid.before(head,...covers);grid.append(body);left.remove();}
+if(meta&&meta.parentElement!==head)head.append(meta);
+if(grid.firstElementChild!==aside)grid.prepend(aside);
+page.classList.remove('reader-combined');
+}else{
+if(canCombine&&left.parentElement!==grid){grid.prepend(left);left.append(head,...covers,body);}
+if(meta&&canCombine&&meta.parentElement!==aside)aside.prepend(meta);
+if(grid.lastElementChild!==aside)grid.append(aside);
+page.classList.toggle('reader-combined',left.parentElement===grid);
+}
+scheduleHeader();
+}
 if(mobile.addEventListener)mobile.addEventListener('change',arrange);else mobile.addListener(arrange);arrange();
 const words=(body.innerText.trim().match(/[\p{L}\p{N}]+(?:['’–-][\p{L}\p{N}]+)*/gu)||[]).length;
 if(!words)return;
@@ -25,7 +43,7 @@ const mins=(count,rate)=>Math.max(1,Math.ceil(count/rate));
 const tools=document.createElement('div');tools.className='reader-tools';
 const time=document.createElement('div');time.className='reader-time';
 time.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>';
-const timeText=document.createElement('span');timeText.textContent=mins(words,220)+' min read';time.append(timeText);tools.append(time);aside.prepend(tools);
+const timeText=document.createElement('span');timeText.textContent=mins(words,220)+' min read';time.append(timeText);tools.append(time);if(meta?.parentElement===aside)meta.after(tools);else aside.prepend(tools);
 if(!('speechSynthesis' in window)||!('SpeechSynthesisUtterance' in window))return;
 const synth=window.speechSynthesis;
 const audio=document.createElement('div');audio.className='reader-audio';
