@@ -78,7 +78,7 @@
 
 /* Cover-first visual essays and consistent archive media frames. */
 .article-page .article-body .pdf-preview.pdf-preview--hero{margin:0 0 2em;padding:0;border-top:0}
-.notes-board .note-card img.pdf-thumbnail,.notes-board .note-card img.decision-thumbnail{aspect-ratio:16/10;object-fit:cover;object-position:center;background:transparent}
+.notes-board .note-card img.pdf-thumbnail,.notes-board .note-card img.decision-thumbnail{aspect-ratio:16/10;object-fit:contain;object-position:center;background:transparent}
 .notes-board .note-list.is-list .note-card img.pdf-thumbnail,.notes-board .note-list.is-list .note-card img.decision-thumbnail{aspect-ratio:16/10}
 .article-page .article-cover.decision-cover img{object-fit:contain;width:100%;max-height:none}
 
