@@ -1,0 +1,54 @@
+{
+  "title": "Designing Across User Realities",
+  "pdf": "original.pdf",
+  "pages": [
+    {
+      "src": "page-01.webp",
+      "width": 960,
+      "height": 1200,
+      "alt": "Designing Across User Realities From dashboards to doorsteps."
+    },
+    {
+      "src": "page-02.webp",
+      "width": 960,
+      "height": 1200,
+      "alt": "Design fails when we design for the ideal day instead of the actual day."
+    },
+    {
+      "src": "page-03.webp",
+      "width": 960,
+      "height": 1200,
+      "alt": "Don’t just design for personas. Design for conditions. Sure, the product works. In Wi-Fi. With full battery. While sitting down. In silence. Congrats! You designed a poster, not a product. The real world was not invited."
+    },
+    {
+      "src": "page-04.webp",
+      "width": 960,
+      "height": 1200,
+      "alt": "The Reality? People use your product: walking, sweating, rushing, switching apps, fixing five things at once. If the product only survives the demo, it might not survive the day."
+    },
+    {
+      "src": "page-05.webp",
+      "width": 960,
+      "height": 1200,
+      "alt": "Empathy isn’t kindness. It’s competence. Speak the language they already operate in. Numbers, cues, sequences, graphs, visual cues... whatever works. Adjust the interface, not the respect."
+    },
+    {
+      "src": "page-06.webp",
+      "width": 960,
+      "height": 1200,
+      "alt": "Design should bend to bandwidth, not drain it. Attention is a scarce resource. Some are analysing. Some are reacting. Some are holding three problems and a human meltdown together."
+    },
+    {
+      "src": "page-07.webp",
+      "width": 960,
+      "height": 1200,
+      "alt": "Empathy is clear-eyed awareness. Not vibes. Users are not struggling with the UI. They’re struggling with life. Our job is not to add to it. Our job is to get out of the way. Design for conditions, not fantasies."
+    },
+    {
+      "src": "page-08.webp",
+      "width": 960,
+      "height": 1200,
+      "alt": "“Who’s the user” is UX 101. ”What world they work in” is UX reality. Design that only survives Figma, is fan fiction."
+    }
+  ]
+}

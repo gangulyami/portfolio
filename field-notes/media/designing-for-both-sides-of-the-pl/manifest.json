@@ -1,0 +1,42 @@
+{
+  "title": "Design That Fuels and Sustains Growth",
+  "pdf": "original.pdf",
+  "pages": [
+    {
+      "src": "page-01.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": "Design that fuels growth. Design that sustains growth."
+    },
+    {
+      "src": "page-02.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": "Revenue design builds Brand Capital Cost design builds Trust Capital"
+    },
+    {
+      "src": "page-03.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": "Design as Strategy. Design as Sanity. They coexist like two gravitational fields. One expanding the universe, one keeping it in orbit."
+    },
+    {
+      "src": "page-04.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": "Design for Strategy (business) Design that fuels growth. Turns intent into impact. Measures acceleration, persuasion, momentum. Design for Sanity (user) Design that inspires action. Builds excitement, confidence, validation."
+    },
+    {
+      "src": "page-05.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": "Design for Sanity (user) Design that simplifies action. Builds trust, calm, and control. Design for Strategy (business) Design that sustains growth. Turns chaos into clarity. Measures efficiency, precision, reliability."
+    },
+    {
+      "src": "page-06.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": "When we design for revenue and cost, we’re not designing for two sides of business, we’re designing for one unified goal: to keep direction from drifting, and clarity from slowing."
+    }
+  ]
+}
