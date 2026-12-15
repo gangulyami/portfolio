@@ -47,3 +47,17 @@
 }
 @media(max-height:420px){.article-page .reading-aside{position:static;max-height:none;overflow:visible}}
 @media print{.article-page>.board-header,.reader-tools{display:none!important}.article-page .reading-aside{position:static;max-height:none;overflow:visible}.article-page .article-body h2{color:#111}}
+
+
+/* Unified desktop article companion: one sticky region from metadata through category. */
+.article-page.reader-combined .reading-grid{padding-top:0;border-top:1px solid var(--line)}
+.article-page.reader-combined .reader-main{min-width:0}
+.article-page.reader-combined .article-head{grid-template-columns:minmax(0,1fr);border-top:0}
+.article-page.reader-combined .reading-aside{margin-top:clamp(28px,5vw,65px);min-width:0}
+.article-page.reader-combined .reading-aside .article-meta{border:0;border-bottom:1px solid var(--line);padding:0 0 18px;margin:0 0 18px;grid-template-columns:1fr;gap:12px}
+.article-page.reader-combined .reading-aside .article-meta a{color:var(--ink)}
+@media print{
+.article-page.reader-combined .reading-aside{display:block!important;position:static;margin:0;padding:0;border:0}
+.article-page.reader-combined .reading-aside>:not(.article-meta){display:none!important}
+.article-page.reader-combined .reading-aside .article-meta{border:0;padding:0}
+}
