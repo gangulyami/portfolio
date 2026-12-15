@@ -61,3 +61,7 @@
 .article-page.reader-combined .reading-aside>:not(.article-meta){display:none!important}
 .article-page.reader-combined .reading-aside .article-meta{border:0;padding:0}
 }
+
+/* Editorial hero artwork: preserve the original 4:3 composition in the reading column. */
+.article-cover--editorial{max-width:740px;margin:0 0 28px}.article-cover--editorial img{width:100%;height:auto;aspect-ratio:4/3;max-height:none;object-fit:contain;display:block}
+@media(max-width:680px){.article-cover--editorial{margin-bottom:20px}}
