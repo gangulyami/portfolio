@@ -84,3 +84,7 @@
 
 /* Editorial category context in the article companion. */
 .article-page .reading-aside p.reading-category-context{font-family:var(--sans);font-size:10px!important;line-height:1.2!important;font-weight:400;color:#b4b4b4;margin:0 0 12px;-webkit-text-size-adjust:100%;text-size-adjust:100%;}
+
+/* Preserve the complete editorial hero within the reading column. */
+.article-cover--editorial{max-width:740px;margin:0 0 28px}.article-page .article-cover--editorial img{width:100%;height:auto;max-height:none;object-fit:contain;display:block}
+@media(max-width:680px){.article-cover--editorial{margin-bottom:20px}}

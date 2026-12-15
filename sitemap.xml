@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://amritaganguly.com/</loc></url>
   <url><loc>https://amritaganguly.com/resume-amrita%20ganguly.html</loc></url>
   <url><loc>https://amritaganguly.com/consulting.html</loc></url>
@@ -23,7 +23,7 @@
   <url><loc>https://amritaganguly.com/typography-you-can-hear.html</loc></url>
   <url><loc>https://amritaganguly.com/whats-next.html</loc></url>
   <url><loc>https://amritaganguly.com/field-notes/</loc></url>
-  <url><loc>https://amritaganguly.com/field-notes/what-if-competency-is-a-design-outcome/</loc></url>
+  <url><loc>https://amritaganguly.com/field-notes/what-if-competency-is-a-design-outcome/</loc><lastmod>2026-12-15</lastmod><image:image><image:loc>https://amritaganguly.com/assets/images/what-if-competency-is-a-design-outcome.jpg</image:loc></image:image></url>
   <url><loc>https://amritaganguly.com/field-notes/if-the-edge-case-is-the-actual-workday/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://amritaganguly.com/field-notes/designing-for-minds/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://amritaganguly.com/field-notes/ux-is-dead-i-killed-it/</loc><lastmod>2026-12-15</lastmod></url>
