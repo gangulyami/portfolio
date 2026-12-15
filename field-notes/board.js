@@ -102,28 +102,21 @@ const data=await response.json();
 if(typeof data.title!=='string'||data.pdf!=='original.pdf'||!Array.isArray(data.pages)||!data.pages.length||data.pages.length>100)return;
 if(data.pages.some(p=>!/^page-\d{2}\.webp$/.test(p.src)||!Number.isFinite(p.width)||!Number.isFinite(p.height)||p.width<1||p.height<1))return;
 const pdf=await fetch(base+data.pdf,{method:'HEAD',credentials:'same-origin'});if(!pdf.ok||/text\/html/i.test(pdf.headers.get('content-type')||''))return;
-const figure=el('figure','pdf-preview');figure.id='original-carousel';figure.setAttribute('aria-labelledby','original-carousel-title');
-const head=el('div','pdf-preview-head'),titleGroup=el('div');
-const label=el('span','pdf-preview-label','From the original post');
-const title=el('h2','',data.title);title.id='original-carousel-title';
-titleGroup.append(label,title);
-const open=el('a','pdf-open','Open full PDF ↗');open.href=base+data.pdf;open.target='_blank';open.rel='noopener';open.setAttribute('aria-label','Open full PDF in a new tab');
-head.append(titleGroup,open);
+const figure=el('figure','pdf-preview');figure.id='original-carousel';figure.setAttribute('aria-label',data.title+' — original visual essay');
 const viewer=el('div','pdf-viewer'),stage=el('div','pdf-stage');
 const img=el('img','pdf-page');img.decoding='async';
 const controls=el('div','pdf-controls');controls.setAttribute('role','group');controls.setAttribute('aria-label','Carousel page controls');
 const previous=el('button','','←'),next=el('button','','→');previous.type=next.type='button';previous.setAttribute('aria-label','Previous page');next.setAttribute('aria-label','Next page');
 const counter=el('span','pdf-count');counter.setAttribute('aria-live','polite');
 controls.append(previous,counter,next);
-const caption=el('figcaption','pdf-caption','Original visual essay · '+data.pages.length+' pages. Browse the artwork or open the original PDF.');
 let index=0;
 function show(i){index=i;const p=data.pages[i];img.width=p.width;img.height=p.height;img.alt=p.alt||data.title+', page '+(i+1);img.src=base+p.src;counter.textContent=(i+1)+' / '+data.pages.length;previous.disabled=i===0;next.disabled=i===data.pages.length-1;}
 previous.addEventListener('click',()=>{if(index>0)show(index-1);});
 next.addEventListener('click',()=>{if(index<data.pages.length-1)show(index+1);});
 controls.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'&&index>0){e.preventDefault();show(index-1);}else if(e.key==='ArrowRight'&&index<data.pages.length-1){e.preventDefault();show(index+1);}});
-stage.append(img);viewer.append(stage,controls);figure.append(head,viewer,caption);
+stage.append(img);viewer.append(stage,controls);figure.append(viewer);
 const ready=new Promise((resolve,reject)=>{img.addEventListener('load',resolve,{once:true});img.addEventListener('error',reject,{once:true});});show(0);await ready;
-img.addEventListener('error',()=>{img.alt='Preview unavailable. Open the full PDF to read this page.';});
+img.addEventListener('error',()=>{img.alt='Preview unavailable for this page.';});
 const hasCover=!!document.querySelector('.article-page .article-cover:not([hidden])');
 if(hasCover){body.append(figure);}else{figure.classList.add('pdf-preview--hero');body.prepend(figure);}
 if(aside){const jump=el('a','pdf-jump',hasCover?'View original carousel ↓':'View original carousel');jump.href='#original-carousel';aside.append(jump);}
