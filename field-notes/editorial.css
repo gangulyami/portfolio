@@ -97,3 +97,20 @@
 .article-page .article-body .game-cta-link:active{transform:scale(.99)}
 .article-page .article-body .game-cta-link:focus-visible{outline:2px solid var(--accent,#5043a0)}
 @media(prefers-reduced-motion:reduce){.article-page .article-body .game-cta-link{transition:none}.article-page .article-body .game-cta-link:hover,.article-page .article-body .game-cta-link:active{transform:none}}
+
+/* Field Notes list: artwork and editorial copy sit alongside each other. */
+@media(min-width:601px){
+.notes-board #note-list.is-list .note-card:has(>img:not([hidden])){
+ display:grid;grid-template-columns:minmax(0, min(30%, 340px)) minmax(0,1fr);
+ grid-template-rows:repeat(5,auto);column-gap:clamp(18px,3vw,34px);row-gap:8px;align-content:center;align-items:start;
+}
+.notes-board #note-list.is-list .note-card>img:not([hidden]){
+ grid-column:1;grid-row:1/6;order:0;align-self:center;width:100%;max-width:none;height:auto;aspect-ratio:16/10;object-fit:contain;object-position:center;
+}
+.notes-board #note-list.is-list .note-card:has(>img:not([hidden]))>.category-label{grid-column:2;grid-row:1}
+.notes-board #note-list.is-list .note-card:has(>img:not([hidden]))>.note-meta{grid-column:2;grid-row:2}
+.notes-board #note-list.is-list .note-card:has(>img:not([hidden]))>h3{grid-column:2;grid-row:3;margin:0}
+.notes-board #note-list.is-list .note-card:has(>img:not([hidden]))>p{grid-column:2;grid-row:4;margin:0}
+.notes-board #note-list.is-list .note-card:has(>img:not([hidden]))>.note-action{grid-column:2;grid-row:5;margin-top:0}
+}
+@media(max-width:600px){.notes-board #note-list.is-list .note-card>img{width:100%;height:auto;aspect-ratio:16/10;object-fit:contain}}
