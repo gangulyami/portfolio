@@ -88,3 +88,12 @@
 /* Preserve the complete editorial hero within the reading column. */
 .article-cover--editorial{max-width:740px;margin:0 0 28px}.article-page .article-cover--editorial img{width:100%;height:auto;max-height:none;object-fit:contain;display:block}
 @media(max-width:680px){.article-cover--editorial{margin-bottom:20px}}
+
+/* Illustrated game calls to action */
+.article-page .article-body .game-cta{margin:1.6em 0 2em;line-height:1}
+.article-page .article-body .game-cta-link{display:block;width:100%;text-decoration:none;border-radius:16px;transition:transform .2s ease,filter .2s ease;outline-offset:4px}
+.article-page .article-body .game-cta-link img{display:block;width:100%;height:auto;max-width:100%;margin:0;object-fit:contain;aspect-ratio:3/1;background:transparent}
+@media(hover:hover){.article-page .article-body .game-cta-link:hover{transform:translateY(-3px);filter:brightness(1.025)}}
+.article-page .article-body .game-cta-link:active{transform:scale(.99)}
+.article-page .article-body .game-cta-link:focus-visible{outline:2px solid var(--accent,#5043a0)}
+@media(prefers-reduced-motion:reduce){.article-page .article-body .game-cta-link{transition:none}.article-page .article-body .game-cta-link:hover,.article-page .article-body .game-cta-link:active{transform:none}}
